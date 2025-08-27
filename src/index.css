@@ -1,0 +1,31 @@
+body, html, #root {
+  margin: 0;
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #0f2027;  /* dark blue/black */
+  background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+  color: #d0f0c0;
+  overflow: hidden;
+}
+
+a {
+  color: #66fcf1;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #45a29e;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1f2833;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #45a29e;
+  border-radius: 4px;
+}
